@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 30px 16px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 24px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+h1 {
+  margin-top: 0;
+  color: #333333;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.search-form button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 4px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.results {
+  max-height: 450px;
+  overflow-y: auto;
+}
+
+.university-item {
+  padding: 12px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.university-item h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: #222222;
+}
+
+.university-item p {
+  margin: 0 0 4px;
+  font-size: 14px;
+  color: #666666;
+}
+
+.university-item a {
+  color: #2563eb;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.university-item a:hover {
+  text-decoration: underline;
+}

@@ -2,10 +2,9 @@
   "name": "full-stack-lab-assignment",
   "version": "1.0.0",
   "private": true,
-  "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "routes": "node 08-express-ejs-routes/server.js",
+    "products": "node 09-product-rest-api/server.js"
   },
   "dependencies": {
     "ejs": "^3.1.10",
